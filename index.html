@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>jüSTa Ssatva Resort Udaipur | Lakeside Eco-luxury Resort Udaipur</title>
+  <meta name="description"
+    content="Stay at jüSTa Ssatva Resort in Udaipur. An eco-luxury lakeside retreat with green architecture, private gardens, serene ambience & fine hospitality." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Flatpickr CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/dark.css">
+</head>
+
+<body>
+
+  <!-- ══════════ NAV ══════════ -->
+  <nav>
+    <a class="nav-logo" href="#"><span>jü</span>STa Ssatva</a>
+    <ul class="nav-links">
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#dining">Dining</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('booking').scrollIntoView({behavior: 'smooth'})">Book
+      Now</button>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Udaipur, Rajasthan — India</p>
+      <h1>jü<em>STa</em> Ssatva<br>Resort</h1>
+      <p class="hero-sub">Where Rajasthani Heritage Meets Timeless Serenity</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn-primary">Reserve Your Stay</a>
+        <a href="#rooms" class="btn-outline">Explore Rooms</a>
+      </div>
+    </div>
+    <div class="hero-scroll">Scroll</div>
+  </section>
+
+  <!-- ══════════ STATS BAR ══════════ -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-num">4.6★</span>
+      <span class="stat-label">Guest Rating</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">1298</span>
+      <span class="stat-label">Reviews</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">4-Star</span>
+      <span class="stat-label">Resort Category</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">₹4,581</span>
+      <span class="stat-label">Starting / Night (Incl. taxes)</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">24/7</span>
+      <span class="stat-label">Concierge Service</span>
+    </div>
+  </div>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section class="about" id="about">
+    <div class="about-img-wrap">
+      <img class="about-img" src="photos/Screenshot 2026-03-05 131613.png" alt="jüSTa Ssatva Resort exterior at dusk"
+        loading="lazy" />
+      <img class="about-img-accent" src="photos/Screenshot 2026-03-05 131651.png" alt="Luxury interior detail"
+        loading="lazy" />
+      <div class="about-gold-tag">Est. Udaipur</div>
+    </div>
+    <div class="about-text">
+      <p class="section-label">Our Story</p>
+      <h2 class="section-title">A Sanctuary in the<br><em>City of Lakes</em></h2>
+      <p class="section-body">
+        A calm city resort for family trips and small celebrations. jüSTa Ssatva Resort, Udaipur, lists 50 rooms and
+        suites — all facing lawns and the pool — with easy rides to the lakes and old city.
+      </p>
+      <p class="section-body" style="margin-top:1rem;">
+        Nestled near Fateh Sagar Lake and surrounded by the Aravallis, our eco-luxury retreat blends Rajasthani green
+        architecture, private gardens, and serene ambience with heartfelt hospitality.
+        <a href="#contact" style="color:var(--gold); font-weight:500; margin-left:0.5rem;">Download Brochure →</a>
+      </p>
+      <div class="about-features">
+        <div class="about-feat">
+          <span class="feat-icon">🏛️</span>
+          <div class="feat-text"><strong>50 Rooms & Suites</strong>Superior, Premium, Deluxe, Family & Suite categories
+          </div>
+        </div>
+        <div class="about-feat">
+          <span class="feat-icon">🌿</span>
+          <div class="feat-text"><strong>Eco-Luxury Design</strong>Green architecture with private lawns & gardens</div>
+        </div>
+        <div class="about-feat">
+          <span class="feat-icon">🍽️</span>
+          <div class="feat-text"><strong>Ssatvik Restaurant</strong>Pure vegetarian multi-cuisine — indoor & outdoor
+            seating</div>
+        </div>
+        <div class="about-feat">
+          <span class="feat-icon">🏊</span>
+          <div class="feat-text"><strong>Swimming Pool</strong>4.5 ft deep, open 7 AM – 7 PM. Free Wi-Fi throughout.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="background:var(--warm-white); padding: 0 4rem;">
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-ornament">✦</span>
+      <div class="divider-line"></div>
+    </div>
+  </div>
+
+  <!-- ══════════ ROOMS ══════════ -->
+  <section class="rooms" id="rooms">
+    <div class="rooms-header">
+      <div>
+        <p class="section-label">Accommodation</p>
+        <h2 class="section-title">Rooms &amp; <em>Suites</em></h2>
+      </div>
+      <p class="section-body" style="max-width:360px;">
+        All 50 rooms and suites at jüSTa Ssatva face the lawns and pool. From the cosy Superior Room to the spacious
+        Suite, every room comes with Cloud Beds™, 43″ TV, rain shower, and complimentary Wi-Fi.
+      </p>
+    </div>
+    <div class="rooms-grid">
+      <!-- Superior Room -->
+      <div class="room-card">
+        <img class="room-img" src="photos/Screenshot 2026-03-05 131630.png" alt="Superior Room | jüSTa Ssatva Resort"
+          loading="lazy" />
+        <div class="room-overlay">
+          <span class="room-tag">Best Value</span>
+          <div class="room-name">Superior Room</div>
+          <div class="room-details"><span>👥 3 Guests</span><span>📐 300 sq.ft.</span><span>🛏️ 1 King/Twin Bed</span>
+          </div>
+          <div class="room-meta">
+            <div class="room-price">from <strong>₹4,581</strong> / night (incl. taxes)</div>
+            <a href="#booking" class="room-action">Book Now →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Premium Room -->
+      <div class="room-card">
+        <img class="room-img" src="photos/Screenshot 2026-03-05 131705.png" alt="Premium Room | jüSTa Ssatva Resort"
+          loading="lazy" />
+        <div class="room-overlay">
+          <div class="room-name">Premium Room</div>
+          <div class="room-details"><span>👥 3 Guests</span><span>📐 315 sq.ft.</span><span>🛏️ 1 King Bed</span></div>
+          <div class="room-meta">
+            <div class="room-price">from <strong>₹5,011</strong> / night (incl. taxes)</div>
+            <a href="#booking" class="room-action">Book Now →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Deluxe Room -->
+      <div class="room-card">
+        <img class="room-img" src="photos/Screenshot 2026-03-05 131810.png" alt="Deluxe Room | jüSTa Ssatva Resort"
+          loading="lazy" />
+        <div class="room-overlay">
+          <span class="room-tag">Most Popular</span>
+          <div class="room-name">Deluxe Room</div>
+          <div class="room-details"><span>👥 3 Guests</span><span>📐 420 sq.ft.</span><span>🛏️ 1 King Bed</span></div>
+          <div class="room-meta">
+            <div class="room-price">from <strong>₹5,872</strong> / night (incl. taxes)</div>
+            <a href="#booking" class="room-action">Book Now →</a>
+          </div>
+        </div>
+      </div>
+      <!-- Suite -->
+      <div class="room-card">
+        <img class="room-img" src="photos/Screenshot 2026-03-05 131848.png" alt="Suite | jüSTa Ssatva Resort"
+          loading="lazy" />
+        <div class="room-overlay">
+          <span class="room-tag">Premium</span>
+          <div class="room-name">Suite</div>
+          <div class="room-details"><span>👥 4 Guests</span><span>📐 580 sq.ft.</span><span>🛏️ 1 King Bed</span></div>
+          <div class="room-meta">
+            <div class="room-price">from <strong>₹9,018</strong> / night (incl. taxes)</div>
+            <a href="#booking" class="room-action">Book Now →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ DINING ══════════ -->
+  <section class="dining" id="dining">
+    <div class="dining-images">
+      <img class="dining-img-main" src="photos/Screenshot 2026-03-05 131831.png"
+        alt="Ssatvik — Pure Vegetarian Restaurant at jüSTa Ssatva" loading="lazy" />
+      <img class="dining-img-thumb" src="photos/Screenshot 2026-03-05 131831.png" alt="Outdoor dining courtyard"
+        loading="lazy" />
+    </div>
+    <div class="dining-content">
+      <p class="section-label">Culinary Experiences</p>
+      <h2 class="section-title">Ssatvik — Pure<br><em>Vegetarian Dining</em></h2>
+      <p class="section-body">
+        Our on-site restaurant Ssatvik is a pure vegetarian restaurant offering multi-cuisine, all-day dining with both
+        indoor and outdoor seating. From breakfast to dinner, every dish is crafted with fresh, wholesome ingredients.
+      </p>
+      <div class="dining-items">
+        <div class="dining-item">
+          <span class="dining-icon">🌅</span>
+          <div>
+            <div class="dining-item-title">Ssatvik — The Restaurant</div>
+            <div class="dining-item-desc">Pure vegetarian multi-cuisine with indoor & outdoor seating. Open all day.
+            </div>
+          </div>
+        </div>
+        <div class="dining-item">
+          <span class="dining-icon">🍃</span>
+          <div>
+            <div class="dining-item-title">18% Off — Book Direct</div>
+            <div class="dining-item-desc">Exclusive discount when you book directly on our website. Lowest price
+              guaranteed.</div>
+          </div>
+        </div>
+        <div class="dining-item">
+          <span class="dining-icon">🏦</span>
+          <div>
+            <div class="dining-item-title">Bank Offers</div>
+            <div class="dining-item-desc">10% off for HDFC & ICICI debit/credit cardholders. 25% off for 5+ days advance
+              booking.</div>
+          </div>
+        </div>
+        <div class="dining-item">
+          <span class="dining-icon">🕐</span>
+          <div>
+            <div class="dining-item-title">Check-in & Check-out</div>
+            <div class="dining-item-desc">Check-in: 2:00 PM &nbsp;|&nbsp; Check-out: 11:00 AM. Book direct for
+              early/late requests.</div>
+          </div>
+        </div>
+      </div>
+      <a href="#dining" class="btn-gold-outline">View Dining →</a>
+      &nbsp;
+      <a href="#dining" class="btn-gold-outline">View Menu →</a>
+    </div>
+  </section>
+
+  <section class="amenities" id="amenities">
+    <div class="amenities-header">
+      <p class="section-label">Wellness &amp; Recreation</p>
+      <h2 class="section-title">Every Comfort<br><em>Thoughtfully Crafted</em></h2>
+    </div>
+    <div class="amenities-grid">
+      <div class="amenity-card">
+        <img class="amenity-img" src="photos/Screenshot 2026-03-05 131641.png" alt="Swimming Pool at jüSTa Ssatva"
+          loading="lazy" />
+        <div class="amenity-overlay">
+          <div class="amenity-icon-wrap">🏊</div>
+          <div class="amenity-name">Swimming Pool</div>
+          <div class="amenity-desc">4.5 ft deep pool open 7:00 AM – 7:00 PM. Poolside loungers and serene surroundings.
+          </div>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <img class="amenity-img" src="photos/Screenshot 2026-03-05 131657.png" alt="Resort Grounds" loading="lazy" />
+        <div class="amenity-overlay">
+          <div class="amenity-icon-wrap">🌿</div>
+          <div class="amenity-name">Private Gardens & Lawns</div>
+          <div class="amenity-desc">All rooms face lush lawns and manicured gardens — a calm green retreat in the city.
+          </div>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <img class="amenity-img" src="photos/Screenshot 2026-03-05 131746.png" alt="Room amenities" loading="lazy" />
+        <div class="amenity-overlay">
+          <div class="amenity-icon-wrap">🛏️</div>
+          <div class="amenity-name">Cloud Beds™ & Rain Showers</div>
+          <div class="amenity-desc">Sink into premium Cloud Beds™, with rain showers, 43″ TV, snack bar, and free Wi-Fi
+            in every room.</div>
+        </div>
+      </div>
+      <div class="amenity-card">
+        <img class="amenity-img" src="photos/Screenshot 2026-03-05 131714.png" alt="Hotel lobby and concierge"
+          loading="lazy" />
+        <div class="amenity-overlay">
+          <div class="amenity-icon-wrap">🔔</div>
+          <div class="amenity-name">24×7 Reception & Parking</div>
+          <div class="amenity-desc">Round-the-clock concierge service, complimentary parking, and air-conditioning
+            throughout.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ GALLERY ══════════ -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header">
+      <div>
+        <p class="section-label">Visual Journey</p>
+        <h2 class="section-title">Life at <em>Ssatva</em></h2>
+      </div>
+      <p style="font-size:0.82rem; color:var(--text-light); max-width:320px; font-weight:300; line-height:1.8;">
+        Each frame captures the soul of our resort — light playing on carved stone, water lilies at dawn, and the warmth
+        of a thousand lamps at dusk.
+      </p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img class="gallery-img" src="photos/Screenshot 2026-03-05 131657.png" alt="Resort exterior with gardens"
+          loading="lazy" />
+      </div>
+      <div class="gallery-item">
+        <img class="gallery-img" src="photos/Screenshot 2026-03-05 131641.png" alt="Pool area at sunset"
+          loading="lazy" />
+      </div>
+      <div class="gallery-item">
+        <img class="gallery-img" src="photos/Screenshot 2026-03-05 131746.png" alt="Bathroom with Rajasthani tile work"
+          loading="lazy" />
+      </div>
+      <div class="gallery-item">
+        <img class="gallery-img" src="photos/Screenshot 2026-03-05 131714.png" alt="Hotel lobby" loading="lazy" />
+      </div>
+      <div class="gallery-item">
+        <img class="gallery-img" src="photos/Screenshot 2026-03-05 131831.png" alt="Heritage courtyard restaurant"
+          loading="lazy" />
+      </div>
+    </div>
+    <div class="gallery-more">
+      <a href="#" class="btn-primary" style="display:inline-block;">View Full Gallery</a>
+    </div>
+  </section>
+
+  <!-- ══════════ TESTIMONIALS ══════════ -->
+  <section class="testimonials" id="reviews">
+    <p class="section-label">Guest Voices</p>
+    <h2 class="section-title" style="margin-bottom:0.5rem;">What Our Guests <em>Say</em></h2>
+    <p style="font-size:0.88rem; font-weight:300; color:var(--text-light);">Rated 4.6 ★ by 1,298 guests on Google &
+      TripAdvisor</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Staying here felt like stepping into a Rajasthani painting. The architecture, the
+          service, and the food were all extraordinary. The sunset from the infinity pool is something we'll never
+          forget."</p>
+        <div class="review-author">
+          <div class="review-avatar">P</div>
+          <div>
+            <div class="review-name">Priya Mehta</div>
+            <div class="review-source">Google Review • Mumbai</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"The Ayurveda spa completely transformed our trip. The therapists were knowledgeable and
+          the treatments were personalised beautifully. We left feeling renewed and utterly relaxed."</p>
+        <div class="review-author">
+          <div class="review-avatar">A</div>
+          <div>
+            <div class="review-name">Arjun & Sneha Kapoor</div>
+            <div class="review-source">TripAdvisor • Delhi</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"The Jharokha restaurant served the most authentic Dal Baati Churma I've had outside my
+          grandmother's kitchen. The courtyard ambience at dinner time is absolutely magical."</p>
+        <div class="review-author">
+          <div class="review-avatar">R</div>
+          <div>
+            <div class="review-name">Rohan Singhania</div>
+            <div class="review-source">Google Review • Bengaluru</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ BOOKING BAND ══════════ -->
+  <div class="booking-band" id="booking">
+    <div class="booking-text">
+      <h2>Reserve Your Stay</h2>
+      <p>Best rate guaranteed · 18% off when you book direct</p>
+    </div>
+    <form class="booking-form" id="booking-form" onsubmit="event.preventDefault(); openBookingModal();">
+      <div class="booking-field">
+        <label>Check-in</label>
+        <div class="input-wrapper">
+          <input type="text" id="checkin" placeholder="Select Date" readonly />
+          <span class="field-icon">🗓️</span>
+        </div>
+      </div>
+      <div class="booking-field">
+        <label>Check-out</label>
+        <div class="input-wrapper">
+          <input type="text" id="checkout" placeholder="Select Date" readonly />
+          <span class="field-icon">🗓️</span>
+        </div>
+      </div>
+      <div class="booking-field custom-dropdown" id="guests-dropdown" tabindex="0">
+        <label>Guests</label>
+        <div class="dropdown-selected">
+          <span class="selected-text">2 Guests</span>
+          <span class="field-icon">▼</span>
+        </div>
+        <div class="dropdown-options">
+          <div class="dropdown-option">1 Guest</div>
+          <div class="dropdown-option selected">2 Guests</div>
+          <div class="dropdown-option">3 Guests</div>
+          <div class="dropdown-option">4 Guests</div>
+          <div class="dropdown-option">5+ Guests</div>
+        </div>
+        <input type="hidden" id="guests" value="2 Guests" />
+      </div>
+      <div class="booking-field custom-dropdown" id="roomtype-dropdown" tabindex="0">
+        <label>Room Type</label>
+        <div class="dropdown-selected">
+          <span class="selected-text">Any Room</span>
+          <span class="field-icon">▼</span>
+        </div>
+        <div class="dropdown-options">
+          <div class="dropdown-option selected">Any Room</div>
+          <div class="dropdown-option">Superior Room</div>
+          <div class="dropdown-option">Premium Room</div>
+          <div class="dropdown-option">Deluxe Room</div>
+          <div class="dropdown-option">Family Room</div>
+          <div class="dropdown-option">Suite</div>
+        </div>
+        <input type="hidden" id="roomtype" value="Any Room" />
+      </div>
+      <button type="submit" class="booking-submit">Check Availability</button>
+    </form>
+  </div>
+
+  <!-- ══════════ BOOKING MODAL ══════════ -->
+  <div class="bm-overlay" id="bm-overlay" onclick="closeBookingModal()"></div>
+  <div class="bm-modal" id="bm-modal" role="dialog" aria-modal="true" aria-label="Reservation">
+
+    <!-- STEP INDICATOR -->
+    <div class="bm-steps">
+      <div class="bm-step active" id="step-dot-1"><span>1</span><small>Rooms</small></div>
+      <div class="bm-step-line"></div>
+      <div class="bm-step" id="step-dot-2"><span>2</span><small>Details</small></div>
+      <div class="bm-step-line"></div>
+      <div class="bm-step" id="step-dot-3"><span>3</span><small>Payment</small></div>
+      <div class="bm-step-line"></div>
+      <div class="bm-step" id="step-dot-4"><span>4</span><small>Confirm</small></div>
+      <button class="bm-close" onclick="closeBookingModal()" aria-label="Close">✕</button>
+    </div>
+
+    <!-- ── STEP 1: ROOM SELECTION ── -->
+    <div class="bm-panel active" id="bm-step-1">
+      <div class="bm-panel-header">
+        <p class="bm-eyebrow">Step 1 of 3</p>
+        <h3 class="bm-title">Select Your <em>Room</em></h3>
+        <p class="bm-subtitle" id="bm-stay-summary">— select dates to see pricing —</p>
+      </div>
+      <div class="bm-rooms-list" id="bm-rooms-list">
+        <!-- Rooms injected by JS -->
+      </div>
+      <div class="bm-panel-footer">
+        <span class="bm-promo-note">🏷️ 18% website exclusive discount applied automatically</span>
+        <button class="bm-btn-primary" onclick="goToStep(2)" id="bm-step1-next" disabled>Continue →</button>
+      </div>
+    </div>
+
+    <!-- ── STEP 2: GUEST DETAILS ── -->
+    <div class="bm-panel" id="bm-step-2">
+      <div class="bm-panel-header">
+        <p class="bm-eyebrow">Step 2 of 3</p>
+        <h3 class="bm-title">Guest <em>Information</em></h3>
+      </div>
+      <div class="bm-form-grid">
+        <div class="bm-field">
+          <label>First Name *</label>
+          <input type="text" id="gf-first" placeholder="Rajesh" />
+        </div>
+        <div class="bm-field">
+          <label>Last Name *</label>
+          <input type="text" id="gf-last" placeholder="Sharma" />
+        </div>
+        <div class="bm-field">
+          <label>Email Address *</label>
+          <input type="email" id="gf-email" placeholder="rajesh@example.com" />
+        </div>
+        <div class="bm-field">
+          <label>Phone Number *</label>
+          <div style="display:flex; gap:0.5rem;">
+            <select id="gf-code"
+              style="width:90px; flex-shrink:0; background:var(--ivory); border:1px solid var(--border); padding:0.75rem; font-family:inherit; font-size:0.85rem; color:var(--text); outline:none;">
+              <option value="+91">🇮🇳 +91</option>
+              <option value="+1">🇺🇸 +1</option>
+              <option value="+44">🇬🇧 +44</option>
+              <option value="+971">🇦🇪 +971</option>
+              <option value="+65">🇸🇬 +65</option>
+              <option value="+61">🇦🇺 +61</option>
+            </select>
+            <input type="tel" id="gf-phone" placeholder="9876543210" style="flex:1;" />
+          </div>
+        </div>
+        <div class="bm-field bm-field-full">
+          <label>Special Requests <small>(optional)</small></label>
+          <textarea id="gf-requests" rows="3"
+            placeholder="Early check-in, anniversary decoration, dietary preferences…"></textarea>
+        </div>
+        <div class="bm-field bm-field-full">
+          <label>GST Number <small>(optional — for business travel)</small></label>
+          <input type="text" id="gf-gst" placeholder="22AAAAA0000A1Z5" />
+        </div>
+      </div>
+      <div class="bm-panel-footer">
+        <button class="bm-btn-ghost" onclick="goToStep(1)">← Back</button>
+        <button class="bm-btn-primary" onclick="validateGuestAndNext()">Continue →</button>
+      </div>
+    </div>
+
+    <!-- ── STEP 3: PAYMENT ── -->
+    <div class="bm-panel" id="bm-step-3">
+      <div class="bm-panel-header">
+        <p class="bm-eyebrow">Step 3 of 3</p>
+        <h3 class="bm-title">Payment <em>Options</em></h3>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="bm-summary-box">
+        <div class="bm-summary-row"><span>Room</span><span id="pay-room-name">—</span></div>
+        <div class="bm-summary-row"><span>Dates</span><span id="pay-dates">—</span></div>
+        <div class="bm-summary-row"><span>Guests</span><span id="pay-guests">—</span></div>
+        <div class="bm-summary-row"><span>Base Rate</span><span id="pay-base">—</span></div>
+        <div class="bm-summary-row bm-discount"><span>18% Direct Discount</span><span id="pay-discount">—</span></div>
+        <div class="bm-summary-row bm-total"><span>Total (incl. taxes)</span><span id="pay-total">—</span></div>
+      </div>
+
+      <!-- Payment Method -->
+      <p
+        style="font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--gold); margin-bottom:1.2rem;">
+        Choose Payment Method</p>
+      <div class="bm-pay-options">
+        <label class="bm-pay-card" id="pay-opt-hotel">
+          <input type="radio" name="pay-method" value="hotel" checked onchange="togglePayMethod(this.value)" />
+          <div class="bm-pay-card-inner">
+            <span class="bm-pay-icon">🏨</span>
+            <div>
+              <strong>Pay at Hotel</strong>
+              <p>No payment now. Pay on arrival by cash, UPI, or card. No card required to confirm.</p>
+            </div>
+            <span class="bm-pay-check">✓</span>
+          </div>
+        </label>
+        <label class="bm-pay-card" id="pay-opt-online">
+          <input type="radio" name="pay-method" value="online" onchange="togglePayMethod(this.value)" />
+          <div class="bm-pay-card-inner">
+            <span class="bm-pay-icon">💳</span>
+            <div>
+              <strong>Pay Online Now</strong>
+              <p>Secure payment via UPI / Debit / Credit card. 10% extra off for HDFC & ICICI cards.</p>
+            </div>
+            <span class="bm-pay-check">✓</span>
+          </div>
+        </label>
+      </div>
+
+      <!-- Online Card Fields (hidden by default) -->
+      <div class="bm-card-fields" id="bm-card-fields" style="display:none;">
+        <div class="bm-form-grid" style="margin-top:1.5rem;">
+          <div class="bm-field bm-field-full">
+            <label>Name on Card *</label>
+            <input type="text" id="card-name" placeholder="RAJESH SHARMA" style="text-transform:uppercase;" />
+          </div>
+          <div class="bm-field bm-field-full">
+            <label>Card Number *</label>
+            <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19"
+              oninput="formatCardNumber(this)" />
+          </div>
+          <div class="bm-field">
+            <label>Expiry *</label>
+            <input type="text" id="card-expiry" placeholder="MM / YY" maxlength="7" oninput="formatExpiry(this)" />
+          </div>
+          <div class="bm-field">
+            <label>CVV *</label>
+            <input type="text" id="card-cvv" placeholder="•••" maxlength="4" />
+          </div>
+        </div>
+        <p class="bm-secure-note">🔒 Your payment is secured with 256-bit SSL encryption</p>
+      </div>
+
+      <div class="bm-policy-note">
+        <p>By completing this reservation you accept our <a href="#faqs" onclick="closeBookingModal()">Reservation
+            Policy</a>. Cancellation is free before check-in for Pay at Hotel bookings.</p>
+      </div>
+      <div class="bm-panel-footer">
+        <button class="bm-btn-ghost" onclick="goToStep(2)">← Back</button>
+        <button class="bm-btn-primary" id="bm-confirm-btn" onclick="completeBooking()">Confirm Reservation</button>
+      </div>
+    </div>
+
+    <!-- ── STEP 4: CONFIRMATION ── -->
+    <div class="bm-panel" id="bm-step-4">
+      <div class="bm-confirm-wrap">
+        <div class="bm-confirm-icon">✓</div>
+        <p class="bm-eyebrow" style="justify-content:center; margin-top:1.5rem;">Reservation Confirmed</p>
+        <h3 class="bm-title" style="text-align:center;">Your stay at <em>Ssatva</em> awaits</h3>
+        <div class="bm-confirm-id">Booking ID: <strong id="bm-booking-id">—</strong></div>
+        <div class="bm-confirm-details" id="bm-confirm-details">
+          <!-- Filled by JS -->
+        </div>
+        <p class="bm-confirm-note">A confirmation has been sent to your email. For any queries, call <a
+            href="tel:+919145979600" style="color:var(--gold);">+91-9145-979-600</a> or <a
+            href="https://wa.me/919590777000" target="_blank" style="color:var(--gold);">WhatsApp us</a>.</p>
+        <div class="bm-confirm-actions">
+          <button class="bm-btn-primary" onclick="closeBookingModal()">Back to Website</button>
+          <button class="bm-btn-ghost" onclick="printConfirmation()">🖨️ Print / Save PDF</button>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end .bm-modal -->
+
+  <section class="location" id="location">
+    <div class="location-map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2152.583559380911!2d73.709911!3d24.541407!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3967efbb16c5b979%3A0x183a6f093696a031!2sj%C3%BCSTa%20Ssatva%20Resort%2C%20Udaipur!5e1!3m2!1sen!2sin!4v1758701120233!5m2!1sen!2sin"
+        width="100%" height="100%" style="border:0; border-radius:12px; min-height:400px;" allowfullscreen=""
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="jüSTa Ssatva Resort location map"></iframe>
+    </div>
+    <div class="location-info">
+      <p class="section-label">Find Us</p>
+      <h2 class="section-title">The Lake City<br>of <em>Rajasthan</em></h2>
+      <p class="section-body">
+        Plot No. 01, Rajasthan Housing Board, Savina, Udaipur. Udaipur — the "City of Lakes" — nestles our resort
+        between the serene Aravallis and Fateh Sagar Lake, offering easy access to every iconic sight.
+      </p>
+      <div class="location-details">
+        <div class="loc-item">
+          <span class="loc-icon">📍</span>
+          <div class="loc-text"><strong>Address</strong>Plot No. 01 Rajasthan Housing Board, Savina, Udaipur, Rajasthan
+            – 313002
+            &nbsp;<a href="https://maps.app.goo.gl/aKN9H8CDzoUBNWidA" target="_blank" style="color:var(--gold);">View on
+              Maps →</a>
+          </div>
+        </div>
+        <div class="loc-item">
+          <span class="loc-icon">✈️</span>
+          <div class="loc-text"><strong>Maharana Pratap Airport (UDR)</strong>23 km · approx. 35 min by car</div>
+        </div>
+        <div class="loc-item">
+          <span class="loc-icon">🚉</span>
+          <div class="loc-text"><strong>Udaipur City Railway Station</strong>3 km · approx. 10 min by car</div>
+        </div>
+        <div class="loc-item">
+          <span class="loc-icon">🚌</span>
+          <div class="loc-text"><strong>Udaipur Bus Stand</strong>4.5 km · approx. 15 min by car</div>
+        </div>
+        <div class="loc-item">
+          <span class="loc-icon">📞</span>
+          <div class="loc-text"><strong>Reservations</strong><a href="tel:+919145979600">+91-9145-979-600</a>
+          </div>
+        </div>
+        <div class="loc-item">
+          <span class="loc-icon">🕐</span>
+          <div class="loc-text"><strong>Check-in / Check-out</strong>2:00 PM Check-in &nbsp;|&nbsp; 11:00 AM Check-out
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ THINGS TO DO ══════════ -->
+  <section style="background:var(--warm-white); padding:4rem;" id="things-to-do">
+    <div style="max-width:900px; margin:0 auto;">
+      <p class="section-label" style="text-align:center;">Discover Udaipur</p>
+      <h2 class="section-title" style="text-align:center; margin-bottom:2rem;">Things to Do <em>Near the Resort</em>
+      </h2>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 3rem;">
+        <div><strong>🏛️ City Palace Museum</strong> — Half-day with galleries and courtyards. (6 km)</div>
+        <div><strong>⛵ Lake Pichola Boat Ride</strong> — Best at sunset. (5 km)</div>
+        <div><strong>🎭 Bagore ki Haveli Folk Dance</strong> — 7 PM show at Neem Chowk.</div>
+        <div><strong>🏰 Sajjangarh Monsoon Palace</strong> — Hilltop panoramic views. Daytime entry.</div>
+        <div><strong>⛩️ Jagdish Temple</strong> — 17th-century landmark near the City Palace.</div>
+        <div><strong>🚣 Fateh Sagar Lake</strong> — Evening strolls and boat rides. (8 km)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FAQs ══════════ -->
+  <section style="background:#e6e6e6; padding:4rem;" id="faqs">
+    <p class="section-label" style="text-align:center;">Need Help?</p>
+    <h2 class="section-title" style="text-align:center; margin-bottom:2rem;">Frequently Asked <em>Questions</em></h2>
+    <div style="max-width:900px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 3rem;">
+      <div>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">How far is the Resort from Maharana Pratap
+            Airport?</summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Approximately 23 km from Maharana Pratap Airport,
+            Udaipur.</p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">How far is the Resort from the Railway
+            Station?</summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Approximately 3 km from Udaipur City Railway
+            Station.</p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">How far is the Resort from Lake Pichola?
+          </summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Located approximately 5 km away — one of the best
+            4-star hotels near Lake Pichola in Udaipur.</p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">How far is the Resort from City Palace?
+          </summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Approximately 6 km from City Palace — one of the
+            best luxury hotels near this iconic landmark.</p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">How far is the Resort from Fateh Sagar
+            Lake?</summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Approximately 8 km — providing easy access to the
+            scenic beauty of the lake area.</p>
+        </details>
+      </div>
+      <div>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">Do you have a restaurant on site?
+          </summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Yes — Ssatvik, a pure vegetarian restaurant
+            offering multi-cuisine dishes for breakfast, lunch, and dinner.</p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">Do you have a swimming pool?</summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Yes. The pool is 4.5 feet deep, open 7:00 AM – 7:00
+            PM, with poolside loungers for a delightful experience.</p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">Is parking available?</summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Yes, complimentary parking is available at the
+            Resort.</p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">What are the nearby attractions?</summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Lake Pichola, City Palace, Monsoon Palace, Bagore
+            Ki Haveli, Fateh Sagar Lake, Jagdish Temple, Hathi Pol Bazaar, Eklingji Temple, Sahelion ki Bari, and more.
+          </p>
+        </details>
+        <details style="margin-bottom:1.2rem;">
+          <summary style="font-weight:500; cursor:pointer; padding:0.5rem 0;">Are there any special offers?</summary>
+          <p style="padding:0.5rem 0; color:#555; font-size:0.9rem;">Yes — 18% off when you book direct, 10% off for
+            HDFC & ICICI cards, and 25% off for 5+ days advance booking.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer id="contact">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="nav-logo" href="#"><span>jü</span>STa Ssatva</a>
+        <p>A calm city resort in Udaipur with 50 rooms & suites facing lawns and the pool, with easy rides to the lakes
+          and old city. Part of jüSTa Hotels & Resorts — Luxury Hotels & Resorts in India.</p>
+        <div class="social-links">
+          <a class="social-link" href="https://www.instagram.com/justa.hotels/" target="_blank"
+            aria-label="Instagram">📷</a>
+          <a class="social-link" href="https://www.facebook.com/justahotels" target="_blank" aria-label="Facebook">f</a>
+          <a class="social-link" href="https://twitter.com/Justahotel" target="_blank" aria-label="Twitter">𝕏</a>
+          <a class="social-link" href="https://www.youtube.com/@justahotels" target="_blank" aria-label="YouTube">▶</a>
+          <a class="social-link" href="https://www.linkedin.com/company/justahotelsandresorts/" target="_blank"
+            aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>The Resort</h4>
+        <ul>
+          <li><a href="#about">About jüSTa Ssatva</a></li>
+          <li><a href="#rooms">Rooms & Suites</a></li>
+          <li><a href="#dining">Ssatvik Restaurant</a></li>
+          <li><a href="#amenities">Amenities & Pool</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Experiences</h4>
+        <ul>
+          <li><a href="#things-to-do">City Palace Museum</a></li>
+          <li><a href="#things-to-do">Lake Pichola Boat Rides</a></li>
+          <li><a href="#things-to-do">Bagore ki Haveli Dance</a></li>
+          <li><a href="#contact">Weddings by jüSTa</a></li>
+          <li><a href="#contact">Meetings & Conferences</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Book & Support</h4>
+        <ul>
+          <li><a href="#booking">Book Direct
+              (Best Price)</a></li>
+          <li><a href="https://www.justahotels.com/special-offers/" target="_blank">Special Offers</a></li>
+          <li><a href="#contact">Hotel Policy</a></li>
+          <li><a href="#contact">Privacy Policy</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <p style="margin-top:1rem; font-size:0.85rem;">
+          📞 <a href="tel:+919145979600" style="color:var(--gold);">+91-9145-979-600</a><br>
+          📞 <a href="tel:+919590777000" style="color:var(--gold);">+91-9590-777-000</a> (Central)<br>
+          💬 <a href="https://wa.me/919590777000" target="_blank" style="color:var(--gold);">WhatsApp Us</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 jüSTa Hotels & Resorts | Onora Hospitality Private Limited | All Rights Reserved
+        &nbsp;|&nbsp; <a href="https://www.justahotels.com/privacy-policy/" target="_blank">Privacy Policy</a>
+        &nbsp;|&nbsp; <a href="ht   tps://www.justahotels.com/policies/" target="_blank">Hotel Policy</a>
+      </p>
+      <div class="ayan-footer-credit">Designed & Developed by Ayan</div>
+      <div class="ayan-floating-credit">Made by Ayan</div>
+      <div class="footer-rating">
+        <span class="footer-stars">★★★★</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Flatpickr JS -->
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="main.js"></script>
+
+</body>
+
+</html>
